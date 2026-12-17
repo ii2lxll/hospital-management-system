@@ -1,0 +1,13 @@
+WRD001|Ward|Ward A|Level 2|AVAILABLE|25|18
+WRD002|Ward|Ward B|Level 3|AVAILABLE|10|4
+ROM001|ConsultationRoom|Room 1|Level 1|AVAILABLE|General|
+LBR001|Laboratory|Lab 1|Level 3|AVAILABLE|Blood|
+XRR001|ImagingRoom|X-Ray 1|Level 3|AVAILABLE|X-Ray|
+LBR002|Laboratory|Microbiology Lab|Level 4|AVAILABLE|Microbiology|
+WRD003|Ward|Ward C|Level 5|AVAILABLE|15|0
+WRD004|Ward|ward X|level 6|MAINTENANCE|12|9
+ROM002|ConsultationRoom|Room 2|Level 10|AVAILABLE|general consultation|
+LBR003|Laboratory|lab 10|level 9|MAINTENANCE|glucos lab|
+ROM100|ConsultationRoom|Demo Room A|Level 1|AVAILABLE|General|
+ROM101|ConsultationRoom|Demo Room B|Level 1|AVAILABLE|General|
+WRD100|Ward|Demo Ward|Level 2|AVAILABLE|10|1

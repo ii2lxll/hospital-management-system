@@ -1,0 +1,10 @@
+CON001|APP001|DR001|PT001|2026-08-26|Patient reports headaches and dizziness for one week.|Hypertension - stage 1
+CON002|APP002|DR005|PT004|2026-10-09|Practice consultation for testing the request workflow|Demo record — laboratory test requested.
+CON003|APP003|DR005|PT004|2026-10-09|Practice record for testing a laboratory request.|Demo only — blood test requested.
+CON004|APP004|DR005|PT004|2026-10-09|Practice record for testing an imaging request|Demo only — X-ray requested.
+CON100|APP100|DR100|PT100|2026-10-08|Fictional presentation record 1.|Practice consultation.
+CON101|APP101|DR100|PT100|2026-10-08|Fictional presentation record 2.|Practice consultation.
+CON102|APP102|DR100|PT100|2026-10-08|Fictional presentation record 3.|Practice consultation.
+CON103|APP103|DR100|PT100|2026-10-08|Fictional presentation record 4.|Practice consultation.
+CON104|APP104|DR100|PT100|2026-10-08|Fictional presentation record 5.|Practice consultation.
+CON105|APP105|DR100|PT100|2026-10-08|Fictional presentation record 6.|Practice consultation.

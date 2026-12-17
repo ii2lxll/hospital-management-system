@@ -1,0 +1,2 @@
+ATY001|Blood Pressure Systolic|mmHg|120.0|140.0|ACTIVE
+ATY002|Body Temperature|C|37.2|38.5|ACTIVE

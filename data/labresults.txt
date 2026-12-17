@@ -1,0 +1,2 @@
+RES001|LAB001|13.8 g/dL|Within normal range|2026-09-02
+RES100|LAB102|Demo result recorded|Fictional training result|2026-10-08

@@ -1,0 +1,2 @@
+SPC001|General Cardiology|DEP001
+SPC002|Diagnostic Imaging|DEP002

@@ -1,0 +1,2 @@
+RAT001|PT001|DOCTOR|DR001|5|Very clear explanation and short waiting time|2026-08-26
+RAT100|PT100|DOCTOR|DR100|4|Clear explanation during the demo visit|2026-10-08

@@ -1,0 +1,22 @@
+AD001|admin|admin123|Main Administrator|main.admin@example.com|0123456789|Admin Staff|ACTIVE
+MM001|sarah|manager123|Sarah Tan|sarah@example.com|0123456785|Medical Manager|ACTIVE
+DR001|ahmad|doctor123|Dr Ahmad Hassan|ahmad@example.com|0123456788|Doctor|ACTIVE
+PT001|patient_three|demo123|Demo Patient Three|patient3@example.com|0123456787|Patient|ACTIVE
+PT002|sara|sara123|Sara Lim|sara@example.com|0123456786|Patient|ACTIVE
+MM002|lim|manager123|Lim Wei Ming|lim@example.com|0123456790|Medical Manager|ACTIVE
+DR002|john|doctor123|Dr John Tan|john.tan@example.com|0123456783|Doctor|ACTIVE
+DR003|ali|doctor123|Dr Ali Karim|ali.karim@example.com|0123456781|Doctor|INACTIVE
+PT003|aminah|patient123|Aminah Yusof|aminah@example.com|0123456770|Patient|INACTIVE
+DR004|doctor_four|demo123|Dr Demo Four|doctor4@example.com|0123456782|Doctor|ACTIVE
+AD002|admin_two|demo123|Demo Receptionist|admin2@example.com|0123456108|Admin Staff|ACTIVE
+DR005|doctor_five|demo123|Dr Demo Five|doctor5@example.com|0123456109|Doctor|ACTIVE
+PT004|patient_four|demo123|Demo Patient Four|patient4@example.com|0123456110|Patient|ACTIVE
+MM004|manager_two|demo123|Demo Manager Two|manager2@example.com|0123456111|Medical Manager|ACTIVE
+AD100|admin_demo|demo123|Demo Administrator|admin@example.com|0123456100|Admin Staff|ACTIVE
+MM100|manager_demo|demo123|Demo Manager|manager@example.com|0123456101|Medical Manager|ACTIVE
+DR100|doctor_demo|demo123|Dr Demo One|doctor@example.com|0123456102|Doctor|ACTIVE
+DR101|doctor_two|demo123|Dr Demo Two|doctor2@example.com|0123456103|Doctor|ACTIVE
+PT100|patient_demo|demo123|Demo Patient One|patient@example.com|0123456104|Patient|ACTIVE
+PT101|patient_two|demo123|Demo Patient Two|patient2@example.com|0123456105|Patient|ACTIVE
+PT102|delete_demo|demo123|Unused Demo Account|delete@example.com|0123456106|Patient|ACTIVE
+PT103|inactive_demo|demo123|Inactive Demo Account|inactive@example.com|0123456107|Patient|INACTIVE

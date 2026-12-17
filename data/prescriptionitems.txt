@@ -1,0 +1,3 @@
+ITM001|PRE001|MED005|1 tablet at night|30 days
+ITM002|PRE001|MED001|1 tablet twice a day|5 days
+ITM100|PRE100|MED001|Demo dosage only|Demo duration only

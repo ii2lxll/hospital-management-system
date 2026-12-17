@@ -1,0 +1,10 @@
+MED001|Paracetamol 500mg|0.50|500
+MED002|Amoxicillin 250mg|1.20|300
+MED003|Ibuprofen 400mg|0.80|400
+MED004|Metformin 500mg|0.90|250
+MED005|Amlodipine 5mg|1.10|200
+MED006|Salbutamol Inhaler|18.00|60
+MED007|Cetirizine 10mg|0.60|350
+MED008|Omeprazole 20mg|1.50|180
+MED009|Atorvastatin 20mg|1.80|150
+MED010|Insulin Injection|35.00|40
